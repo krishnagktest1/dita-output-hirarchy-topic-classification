@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="postinstallation_configuration_39a880">
+  <title>Post-Installation Configuration</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>After installing the Adobe Sign packages, you must configure the following Adobe Sign Admin Settings.</p>
+      <ul>
+        <li>Configuring Adobe Sign Admin Settings</li>
+        <li>Basic Customization</li>
+        <li>Configuring Don't Copy Opportunity Setting</li>
+        <li>System Properties</li>
+        <li>Configuring Document Storage Type</li>
+        <li>Customizing Action Button</li>
+        <li>Running the Migration Script</li>
+      </ul>
+    </context>
+  </taskbody>
+</task>

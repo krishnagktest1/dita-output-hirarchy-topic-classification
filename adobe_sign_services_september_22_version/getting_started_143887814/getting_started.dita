@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="getting_started_4b55dd">
+  <title>Getting Started</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>This section explains the tasks to be performed to get started with the Adobe Sign Services.</p>
+    </context>
+  </taskbody>
+</task>
